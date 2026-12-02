@@ -128,7 +128,7 @@ export default function DepartureDatesSection({
               }
               className="gold-luxury-btn text-[#041524] font-black text-xs sm:text-sm px-8 py-4 rounded-xl inline-flex items-center gap-2 shadow-xl tracking-wider uppercase"
             >
-              <span>CHECK AVAILABLE DATES</span>
+              <span>BOOK YOUR THAILAND GETAWAY</span>
               <ArrowRight className="w-4 h-4 stroke-[3]" />
             </button>
           </div>

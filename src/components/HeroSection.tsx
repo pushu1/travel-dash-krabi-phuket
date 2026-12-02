@@ -4,6 +4,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import {
   Sparkles,
+  ArrowRight,
   ChevronDown,
   Plane,
   Hotel,
@@ -163,24 +164,40 @@ export default function HeroSection({
                   onClick={onHoldSeatsClick}
                   className="text-[11px] font-extrabold uppercase tracking-wider text-[#041524] bg-[#E8CC70] hover:bg-[#D4AF37] px-3 py-1 rounded-lg transition-colors"
                 >
-                  Reserve Seat Hold
+                  SECURE YOUR SEATS NOW
                 </button>
               </div>
             </div>
 
-            {/* Secondary Explore CTA */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
+            {/* Primary & Secondary Hero CTAs */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <button
+                type="button"
+                onClick={onHoldSeatsClick}
+                className="gold-luxury-btn text-[#041524] font-black text-sm sm:text-base px-8 py-4 rounded-xl flex items-center justify-center gap-2.5 shadow-2xl tracking-wider uppercase"
+              >
+                <span>RESERVE MY SEATS</span>
+                <ArrowRight className="w-4 h-4 stroke-[3]" />
+              </button>
+
               <button
                 type="button"
                 onClick={scrollToHighlights}
-                className="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs sm:text-sm border border-white/20 transition-all flex items-center gap-2 hover:border-[#2DD4BF]/50"
+                className="px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs sm:text-sm border border-white/20 transition-all flex items-center justify-center gap-2 hover:border-[#2DD4BF]/50"
               >
                 <span>EXPLORE KRABI &amp; PHUKET ITINERARY</span>
                 <ChevronDown className="w-4 h-4 text-[#2DD4BF]" />
               </button>
-              <span className="text-xs text-[#FAF6EE]/65 flex items-center gap-2">
+            </div>
+            <div className="flex flex-wrap items-center gap-3 text-xs text-[#FAF6EE]/70">
+              <span className="inline-flex items-center gap-1.5 text-[#E8CC70] font-semibold">
+                <Sparkles className="w-3.5 h-3.5" />
+                Hold Your Seats for Just ₹500!
+              </span>
+              <span className="text-[#FAF6EE]/40 hidden sm:inline">•</span>
+              <span className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#2DD4BF] animate-ping" />
-                Quoted 23–27 Dec 2026 &amp; Jan Departures
+                Quoted 23–27 Dec 2026 &amp; Jan Departures (subject to confirmation)
               </span>
             </div>
           </motion.div>

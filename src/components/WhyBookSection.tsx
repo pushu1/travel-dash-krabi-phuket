@@ -124,7 +124,7 @@ export default function WhyBookSection({ onHoldSeatsClick }: WhyBookSectionProps
                 onClick={onHoldSeatsClick}
                 className="gold-luxury-btn text-[#041524] font-black text-xs px-5 py-3 rounded-xl inline-flex items-center gap-1.5 uppercase tracking-wider"
               >
-                <span>Hold Seats</span>
+                <span>RESERVE MY SEATS</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             )}

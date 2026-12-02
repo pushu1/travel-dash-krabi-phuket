@@ -79,7 +79,7 @@ export default function FinalCtaSection({ onHoldSeatsClick }: FinalCtaSectionPro
               onClick={handlePrimaryClick}
               className="w-full sm:w-auto gold-luxury-btn text-[#041524] font-black text-sm sm:text-base px-9 py-4 rounded-xl flex items-center justify-center gap-2.5 shadow-2xl tracking-wider uppercase"
             >
-              <span>PLAN MY THAILAND TRIP</span>
+              <span>RESERVE YOUR SPOT</span>
               <ArrowRight className="w-4 h-4 stroke-[3]" />
             </button>
 

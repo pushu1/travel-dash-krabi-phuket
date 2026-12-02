@@ -293,19 +293,19 @@ export default function SeatHoldModal({
               {isSubmitting ? (
                 <>
                   <Loader2 className="w-4 h-4 animate-spin text-[#041524]" />
-                  <span>Checking Package Availability...</span>
+                  <span>Reserving Your Request...</span>
                 </>
               ) : (
                 <>
-                  <span>CHECK PACKAGE AVAILABILITY</span>
+                  <span>RESERVE MY SEATS</span>
                   <ArrowRight className="w-4 h-4 stroke-[3]" />
                 </>
               )}
             </button>
           </div>
 
-          <p className="text-[11px] text-[#FAF6EE]/65 text-center leading-normal font-light">
-            Our travel team will contact you on WhatsApp to help you plan your trip.
+          <p className="text-[11px] text-[#FAF6EE]/70 text-center leading-normal font-light">
+            <strong className="text-[#E8CC70]">Hold Your Seats for Just ₹500!</strong> Subject to availability &amp; confirmation by our travel team on WhatsApp.
           </p>
         </form>
       </div>

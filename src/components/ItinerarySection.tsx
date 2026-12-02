@@ -263,7 +263,7 @@ export default function ItinerarySection({ onHoldSeatsClick }: ItinerarySectionP
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-12 text-center">
+        <div className="mt-12 text-center space-y-2.5">
           <button
             type="button"
             onClick={
@@ -275,8 +275,11 @@ export default function ItinerarySection({ onHoldSeatsClick }: ItinerarySectionP
             className="gold-luxury-btn text-[#041524] font-black text-xs sm:text-sm px-8 py-4 rounded-xl inline-flex items-center gap-2 tracking-wider uppercase shadow-xl"
           >
             <Sparkles className="w-4 h-4" />
-            <span>HOLD SEATS FOR ₹500 &amp; LOCK THIS ITINERARY</span>
+            <span>PLAN MY THAILAND TRIP</span>
           </button>
+          <p className="text-xs text-[#E8CC70] font-semibold">
+            Hold Your Seats for Just ₹500! (Subject to availability &amp; confirmation by our travel team)
+          </p>
         </div>
       </div>
     </section>

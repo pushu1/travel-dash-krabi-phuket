@@ -22,11 +22,11 @@ export default function AddonExperiencesSection({
   }, 0);
 
   const handleProceed = () => {
-    const el = document.querySelector('#enquiry-form');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    } else if (onHoldSeatsClick) {
+    if (onHoldSeatsClick) {
       onHoldSeatsClick();
+    } else {
+      const el = document.querySelector('#enquiry-form');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
@@ -184,13 +184,17 @@ export default function AddonExperiencesSection({
             <button
               type="button"
               onClick={handleProceed}
-              className="w-full sm:w-auto turquoise-luxury-btn text-white font-extrabold text-xs sm:text-sm px-7 py-4 rounded-xl flex items-center justify-center gap-2 shadow-xl tracking-wider uppercase shrink-0"
+              className="w-full sm:w-auto gold-luxury-btn text-[#041524] font-black text-xs sm:text-sm px-7 py-4 rounded-xl flex items-center justify-center gap-2 shadow-xl tracking-wider uppercase shrink-0"
             >
-              <span>CONTINUE WITH ENQUIRY</span>
+              <span>RESERVE MY SEATS</span>
               <ArrowRight className="w-4 h-4 stroke-[3]" />
             </button>
           </div>
         </motion.div>
+
+        <p className="mt-4 text-center text-xs text-[#E8CC70] font-semibold">
+          Hold Your Seats for Just ₹500! Selected add-ons will be confirmed with our travel team.
+        </p>
       </div>
     </section>
   );

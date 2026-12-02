@@ -33,6 +33,19 @@ export default function HomePage() {
     setSeatHoldModalOpen(false);
   };
 
+  const scrollToEnquiryForm = () => {
+    const el = document.getElementById('enquiry-form');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const nameInput = document.getElementById('hero-fullName') as HTMLInputElement | null;
+      if (nameInput) {
+        setTimeout(() => nameInput.focus({ preventScroll: true }), 550);
+      }
+    } else {
+      openSeatHoldModal();
+    }
+  };
+
   const toggleAddon = (id: string) => {
     setSelectedAddons((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
@@ -42,11 +55,11 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-[#041524] text-[#FAF6EE] relative overflow-x-hidden">
       {/* 1. Navigation Bar */}
-      <Navbar onHoldSeatsClick={openSeatHoldModal} />
+      <Navbar onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 2. Hero Section with Enquiry Form */}
       <HeroSection
-        onHoldSeatsClick={openSeatHoldModal}
+        onHoldSeatsClick={scrollToEnquiryForm}
         selectedDate={selectedDate}
         onDateChange={setSelectedDate}
         selectedAddons={selectedAddons}
@@ -60,7 +73,7 @@ export default function HomePage() {
       />
 
       {/* 4. Package Highlights */}
-      <PackageHighlightsSection onHoldSeatsClick={openSeatHoldModal} />
+      <PackageHighlightsSection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 5. Destinations – Krabi and Phuket */}
       <DestinationsSection />
@@ -69,7 +82,7 @@ export default function HomePage() {
       <IncludedExperiencesSection />
 
       {/* 7. Day-by-Day Itinerary */}
-      <ItinerarySection onHoldSeatsClick={openSeatHoldModal} />
+      <ItinerarySection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 8. Hotel Details */}
       <HotelDetailsSection />
@@ -78,7 +91,7 @@ export default function HomePage() {
       <AddonExperiencesSection
         selectedAddons={selectedAddons}
         onToggleAddon={toggleAddon}
-        onHoldSeatsClick={openSeatHoldModal}
+        onHoldSeatsClick={scrollToEnquiryForm}
       />
 
       {/* 10. Package Inclusions & Exclusions */}
@@ -88,23 +101,23 @@ export default function HomePage() {
       <DepartureDatesSection
         selectedDate={selectedDate}
         onSelectDate={setSelectedDate}
-        onHoldSeatsClick={openSeatHoldModal}
+        onHoldSeatsClick={scrollToEnquiryForm}
       />
 
       {/* 12. Why Book With Travel Dash */}
-      <WhyBookSection onHoldSeatsClick={openSeatHoldModal} />
+      <WhyBookSection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 13. Frequently Asked Questions */}
       <FaqSection />
 
       {/* 14. Final CTA */}
-      <FinalCtaSection onHoldSeatsClick={openSeatHoldModal} />
+      <FinalCtaSection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 15. Premium Footer */}
       <Footer />
 
       {/* Floating WhatsApp & Mobile Sticky Bar */}
-      <FloatingActionBar onHoldSeatsClick={openSeatHoldModal} />
+      <FloatingActionBar onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* Seat Hold Modal */}
       <SeatHoldModal

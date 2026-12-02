@@ -139,7 +139,7 @@ export default function PackageHighlightsSection({ onHoldSeatsClick }: PackageHi
             }
             className="gold-luxury-btn text-[#041524] font-black text-xs sm:text-sm px-7 py-3.5 rounded-xl flex items-center gap-2 shrink-0 tracking-wider uppercase"
           >
-            <span>CHECK AVAILABILITY</span>
+            <span>SECURE YOUR SEATS NOW</span>
             <ArrowRight className="w-4 h-4 stroke-[3]" />
           </button>
         </motion.div>

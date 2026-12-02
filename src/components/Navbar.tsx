@@ -160,7 +160,7 @@ export default function Navbar({ onHoldSeatsClick }: NavbarProps) {
               className="gold-luxury-btn text-[#041524] font-extrabold text-xs px-4 sm:px-5 py-2.5 rounded-xl flex items-center gap-1.5 shadow-lg tracking-wide uppercase"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>HOLD SEATS • ₹500</span>
+              <span>RESERVE MY SEATS</span>
             </button>
           </div>
 
@@ -171,7 +171,7 @@ export default function Navbar({ onHoldSeatsClick }: NavbarProps) {
               className="gold-luxury-btn text-[#041524] font-extrabold text-[11px] px-3 py-2 rounded-xl flex items-center gap-1 shadow-md uppercase"
             >
               <Sparkles className="w-3 h-3" />
-              <span>Enquire</span>
+              <span>RESERVE SEATS</span>
             </button>
 
             <button
@@ -240,8 +240,11 @@ export default function Navbar({ onHoldSeatsClick }: NavbarProps) {
                 className="w-full gold-luxury-btn text-[#041524] font-black text-xs sm:text-sm py-3.5 rounded-xl flex items-center justify-center gap-2 shadow-xl tracking-wide uppercase"
               >
                 <Sparkles className="w-4 h-4" />
-                <span>HOLD MY SEATS FOR ₹500</span>
+                <span>RESERVE MY SEATS</span>
               </button>
+              <p className="text-[11px] text-center text-[#E8CC70] font-semibold">
+                Hold Your Seats for Just ₹500!
+              </p>
             </div>
           </motion.div>
         )}

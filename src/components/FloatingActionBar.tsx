@@ -19,7 +19,7 @@ export default function FloatingActionBar({ onHoldSeatsClick }: FloatingActionBa
         <div className="flex items-center justify-between gap-3">
           <div className="flex flex-col">
             <span className="text-[10px] uppercase font-bold tracking-wider text-[#2DD4BF]">
-              Krabi + Phuket • 4N/5D
+              Hold Seats for ₹500
             </span>
             <div className="flex items-baseline gap-1">
               <span className="text-base font-black text-[#E8CC70] font-serif">
@@ -46,7 +46,7 @@ export default function FloatingActionBar({ onHoldSeatsClick }: FloatingActionBa
               className="gold-luxury-btn text-[#041524] font-black text-xs px-4 py-2.5 rounded-xl flex items-center gap-1.5 shadow-lg active:scale-95 uppercase tracking-wider"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>HOLD SEATS • ₹500</span>
+              <span>RESERVE MY SEATS</span>
             </button>
           </div>
         </div>
