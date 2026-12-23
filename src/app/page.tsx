@@ -14,6 +14,7 @@ import InclusionsExclusionsSection from '@/components/InclusionsExclusionsSectio
 import DepartureDatesSection from '@/components/DepartureDatesSection';
 import WhyBookSection from '@/components/WhyBookSection';
 import FaqSection from '@/components/FaqSection';
+import BookingSection from '@/components/BookingSection';
 import FinalCtaSection from '@/components/FinalCtaSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -57,13 +58,8 @@ export default function HomePage() {
       {/* 1. Navigation Bar */}
       <Navbar onHoldSeatsClick={scrollToEnquiryForm} />
 
-      {/* 2. Hero Section with Enquiry Form */}
-      <HeroSection
-        onHoldSeatsClick={scrollToEnquiryForm}
-        selectedDate={selectedDate}
-        onDateChange={setSelectedDate}
-        selectedAddons={selectedAddons}
-      />
+      {/* 2. Full-Width Hero Section (No Form) */}
+      <HeroSection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 3. Introduction */}
       <IntroductionSection
@@ -110,7 +106,14 @@ export default function HomePage() {
       {/* 13. Frequently Asked Questions */}
       <FaqSection />
 
-      {/* 14. Final CTA */}
+      {/* 14. Dedicated Booking & Enquiry Form Section */}
+      <BookingSection
+        selectedDate={selectedDate}
+        onDateChange={setSelectedDate}
+        selectedAddons={selectedAddons}
+      />
+
+      {/* 15. Final CTA */}
       <FinalCtaSection onHoldSeatsClick={scrollToEnquiryForm} />
 
       {/* 15. Premium Footer */}

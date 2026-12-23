@@ -103,7 +103,7 @@ export default function HeroEnquiryForm({
           numberOfTravellers: formData.numberOfTravellers,
           selectedAddons,
           totalEstimatedPrice,
-          source: 'Hero Side Enquiry Panel',
+          source: 'Landing Page Booking Form',
         }),
       });
 
@@ -141,7 +141,7 @@ export default function HeroEnquiryForm({
         value: totalEstimatedPrice,
         departureDate: formData.preferredDepartureDate,
         travellingWith: formData.travellingWith,
-        source: 'Hero Side Enquiry Panel',
+        source: 'Landing Page Booking Form',
       });
 
       setSubmitSuccess(true);
